@@ -49,3 +49,7 @@ msgstr "Informació local"
 msgctxt "view:party.party:"
 msgid "IMAP"
 msgstr "IMAP"
+
+msgctxt "model:imap.server-party.party,string:"
+msgid "Imap Server - Party"
+msgstr "Servidor IMAP - Tercer"
